@@ -2,7 +2,6 @@ import 'package:fluentui_icons/fluentui_icons.dart';
 import 'package:flutter/material.dart';
 import 'package:ticket_app/Base/res/styles/app_styles.dart';
 import 'package:ticket_app/Base/wigdets/app_double_text.dart';
-import 'package:ticket_app/Base/wigdets/ticket_view.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -72,19 +71,12 @@ class HomeScreen extends StatelessWidget {
                 ),
 
                 const SizedBox(height: 20),
-                SingleChildScrollView(
-                  scrollDirection: Axis.horizontal,
-                  child: Row(
-                    children: [
-                      TicketView(),
-                      TicketView(),
-                      SizedBox(width: 15),
-                      TicketView(),
-                      SizedBox(width: 15),
-                      TicketView(),
-                    ],
-                  ),
-                ),
+                // SingleChildScrollView(
+                //   scrollDirection: Axis.horizontal,
+                //   child: Row(
+                //     children: ticketList.take(2).map(singleTicket) => TicketView();
+                //   ). toList(),
+                // ),
               ],
             ),
           ),
