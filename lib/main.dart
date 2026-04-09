@@ -1,16 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:ticket_app/Base/bottom_nav_bar.dart';
+import 'package:ticket_app/screens/search/home/all_tickets.dart';
 
 void main() {
   runApp(const MyApp());
-  //?:
-  int x = 10;
-  x == 10 ? print("He is a kid") : print("He is not a kid");
-  /*If (x==10){
-   print("He is a kid");
-  } else {
-    print("He is not a kid");
-  }*/
 }
 
 class MyApp extends StatelessWidget {
@@ -18,9 +11,12 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: BottomNavBar(),
+      routes: {
+        "/": (context) => BottomNavBar(),
+        "/all_tickets": (context) => const AllTickets(),
+      },
     );
   }
 }
